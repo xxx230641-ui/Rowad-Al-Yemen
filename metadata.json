@@ -1,0 +1,6 @@
+{
+  "name": "مركز رواد اليمن الطبي التشخيصي",
+  "description": "الموقع الرسمي لمركز رواد اليمن الطبي التشخيصي في صنعاء - خدمات التصوير بالرنين المغناطيسي والأشعة المقطعية والأشعة السينية والمختبرات الطبية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
